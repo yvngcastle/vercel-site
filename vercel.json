@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/@:user/:slug", "destination": "/api/clip?u=:user&s=:slug" },
+    { "source": "/download", "destination": "/api/download" }
+  ]
+}
